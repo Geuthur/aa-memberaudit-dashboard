@@ -34,6 +34,7 @@ Section Order:
 - Bumped dev dependency eslint to 10.15 (minimatch 11, fixes GHSA-g3hv-75wg-m249)
 - CI and pre-commit now use Node 26 (LTS); npm dev dependencies updated within their current major versions
 - CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
+- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
 
 ### Added
 
