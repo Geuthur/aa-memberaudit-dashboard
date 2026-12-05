@@ -30,6 +30,7 @@ Section Order:
 
 ### Fixed
 
+- Security (dev only): cross-spawn 7.1.2 (GHSA-ghv9-86vm-4v8m, #118) and minimatch 11.0.10 (GHSA-3924-r96c-gp9w)
 - Dashboard status icons no longer call `format_html()` without arguments (deprecated in Django 5.0, `TypeError` since Django 6.0); the tooltip text is passed as a placeholder and escaped
 
 ### Changed
