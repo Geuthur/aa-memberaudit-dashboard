@@ -28,6 +28,10 @@ Section Order:
 
 <!-- Your changes go here -->
 
+### Fixed
+
+- Dashboard status icons no longer call `format_html()` without arguments (deprecated in Django 5.0, `TypeError` since Django 6.0); the tooltip text is passed as a placeholder and escaped
+
 ### Changed
 
 - Bumped dev dependencies stylelint to 18 and stylelint-config-standard to 41; the pre-commit stylelint hook sets `--config-basedir` to its own environment because stylelint 18 no longer loads configs from global node_modules
