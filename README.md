@@ -57,20 +57,13 @@ INSTALLED_APPS += [
 ]
 ```
 
-The app has no scheduled tasks and no settings.
+The app has no models, no scheduled tasks, no settings and no static files of its own, so there is nothing to migrate or collect.
 
-### 3. Migrate and collect static files
-
-```shell
-python manage.py migrate
-python manage.py collectstatic --noinput
-```
-
-### 4. Restart Alliance Auth
+### 3. Restart Alliance Auth
 
 Restart your supervisor services (or containers) so the new app is loaded.
 
-### 5. Give permissions
+### 4. Give permissions
 
 The widget appears on the dashboard for users who have the Member Audit permission `memberaudit.basic_access` (see [Permissions](#-permissions)).
 
@@ -86,8 +79,6 @@ AA Memberaudit Dashboard defines no permissions of its own.
 
 ```shell
 pip install -U aa-memberaudit-dashboard
-python manage.py migrate
-python manage.py collectstatic --noinput
 ```
 
 Then restart Alliance Auth. Check the [CHANGELOG](CHANGELOG.md) for breaking changes first.
