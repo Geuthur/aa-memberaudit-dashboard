@@ -37,7 +37,7 @@ The widget only shows the characters of the logged-in user.
 ## 📦 Installation
 
 > [!IMPORTANT]
-> **Requirements:** Alliance Auth **5.2** or newer, Python 3.12 to 3.14 and [Member Audit](https://gitlab.com/ErikKalkoken/aa-memberaudit) (`aa-memberaudit`), which is installed as a dependency.
+> **Requirements:** Alliance Auth **5.5** or newer, Python 3.12 to 3.14 and [Member Audit](https://gitlab.com/ErikKalkoken/aa-memberaudit) (`aa-memberaudit`), which is installed as a dependency.
 > Member Audit has to be set up already.
 
 ### 1. Install the package
