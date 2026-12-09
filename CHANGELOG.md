@@ -28,30 +28,31 @@ Section Order:
 
 <!-- Your changes go here -->
 
-### Fixed
-
-- Security (dev only): cross-spawn 7.1.2 (GHSA-ghv9-86vm-4v8m, #118) and minimatch 11.0.10 (GHSA-3924-r96c-gp9w)
-- Dashboard status icons no longer call `format_html()` without arguments (deprecated in Django 5.0, `TypeError` since Django 6.0); the tooltip text is passed as a placeholder and escaped
-
-### Changed
-
-- Requires Alliance Auth 5.5 or newer
-- README: new layout with feature table, step-by-step installation and an update guide
-- Bumped dev dependencies stylelint to 18 and stylelint-config-standard to 41; the pre-commit stylelint hook sets `--config-basedir` to its own environment because stylelint 18 no longer loads configs from global node_modules
-- Bumped dev dependency eslint to 10.15 (minimatch 11, fixes GHSA-g3hv-75wg-m249)
-- CI and pre-commit now use Node 26 (LTS); npm dev dependencies updated within their current major versions
-- CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
-- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
-- Requires Python 3.12 or newer
-- pre-commit targets Python 3.12 (pyupgrade, black, blacken-docs, pylint), `tox.ini` no longer lists Python 3.11
+## [2.1.0] - 2026-12-09
 
 ### Added
 
 - ESI package info `__esi_compatibility_date__` and `__operations__` (`GetStatus`) in `madashboard/__init__.py`
 - Optional extra `tests-allianceauth-development` (test packages plus the Alliance Auth 6 pre-release) for the tox environment `allianceauth-development` and `make tox-tests-development`; a non-blocking CI job "AA Development" runs it on Python 3.13 and 3.14
 
+### Fixed
+
+- Security (dev only): cross-spawn 7.1.2 (GHSA-ghv9-86vm-4v8m, #118) and minimatch 11.0.10 (GHSA-3924-r96c-gp9w)
+- Dashboard status icons no longer call `format_html()` without arguments (deprecated in Django 5.0, `TypeError` since Django 6.0); the tooltip text is passed as a placeholder and escaped
+- `make coverage` now exits with the status of the test run instead of 0 when tests failed
+
 ### Changed
 
+- Requires Alliance Auth 5.5 or newer
+- Requires Python 3.12 or newer
+- README: new layout with feature table, step-by-step installation and an update guide
+- Bumped dev dependencies stylelint to 18 and stylelint-config-standard to 41; the pre-commit stylelint hook sets `--config-basedir` to its own environment because stylelint 18 no longer loads configs from global node_modules
+- Bumped dev dependency eslint to 10.15 (minimatch 11, fixes GHSA-g3hv-75wg-m249)
+- CI and pre-commit now use Node 26 (LTS); npm dev dependencies updated within their current major versions
+- CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow and the obsolete `libbz2-dev` install step are removed, `release.yml` builds the package on release
+- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
+- pre-commit targets Python 3.12 (pyupgrade, black, blacken-docs, pylint), `tox.ini` no longer lists Python 3.11
+- Dependabot collects npm major updates in their own group
 - Tests use the uniform test case class of the repo template: `madashboard/tests/__init__.py` provides `SocketAccessError`, `NoSocketsTestCase` and `AuthTestCase`, and the new `UserMainFactory` in `madashboard/tests/testdata/app.py` creates users with Member Audit access
 - Test factories and helpers for Alliance Auth models now come from `aa-evesde-factory` (added to both test extras) instead of `app_utils` and `memberaudit.tests.utils`
 - The app logger is now created once in `madashboard/providers.py` as `AppLogger` (prefix `MemberAudit Dashboard`), like in the repo template; modules import it with `from madashboard.providers import logger`. The unused logger in `madashboard/views.py` was removed
@@ -59,10 +60,6 @@ Section Order:
 ### Removed
 
 - Unused empty stub modules `admin.py`, `app_settings.py`, `decorators.py`, `errors.py`, `forms.py`, `models.py`, `tasks.py` and `urls.py` in `madashboard/`
-
-### Fixed
-
-- Fixed `make coverage` exiting with 0 when tests failed. The reports are still created, and the target now exits with the status of the test run, or with the status of `coverage report` if the tests passed.
 
 ## [2.0.1] - 2026-09-10
 
@@ -230,4 +227,5 @@ Section Order:
 [1.1.3]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v1.1.2...v1.1.3 "1.1.3"
 [2.0.0]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v1.1.3...v2.0.0 "2.0.0"
 [2.0.1]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.0.0...v2.0.1 "v2.0.1"
-[in development]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.0.1...HEAD "In Development"
+[2.1.0]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.0.1...v2.1.0 "v2.1.0"
+[in development]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.1.0...HEAD "In Development"
