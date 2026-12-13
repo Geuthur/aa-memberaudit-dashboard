@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AA Member Audit Dashboard 1.1.0\n"
-"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/alliance-auth/aa-"
+"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-"
 "memberaudit-dashboard/\n"
 "POT-Creation-Date: 2026-12-09 13:37+0100\n"
 "PO-Revision-Date: 2026-10-25 13:06+0000\n"
