@@ -31,6 +31,7 @@ Section Order:
 ### Fixed
 
 - [FIX] Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
+- [FIX] Log entries show the calling module (e.g. `madashboard.tasks`) instead of `madashboard.providers` for every message: `AppLogger` names each entry after the module it comes from
 
 ## [2.1.0] - 2026-12-09
 
