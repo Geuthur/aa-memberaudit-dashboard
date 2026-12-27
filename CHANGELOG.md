@@ -28,14 +28,16 @@ Section Order:
 
 <!-- Your changes go here -->
 
-### Changed
-
-- [CHANGE] Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
+## [2.1.1] - 2026-12-27
 
 ### Fixed
 
-- [FIX] Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
-- [FIX] Log entries show the calling module (e.g. `madashboard.tasks`) instead of `madashboard.providers` for every message: `AppLogger` names each entry after the module it comes from
+- Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
+- Log entries show the calling module (e.g. `madashboard.tasks`) instead of `madashboard.providers` for every message: `AppLogger` names each entry after the module it comes from
+
+### Changed
+
+- Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
 
 ## [2.1.0] - 2026-12-09
 
@@ -237,4 +239,5 @@ Section Order:
 [2.0.0]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v1.1.3...v2.0.0 "2.0.0"
 [2.0.1]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.0.0...v2.0.1 "v2.0.1"
 [2.1.0]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.0.1...v2.1.0 "v2.1.0"
-[in development]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.1.0...HEAD "In Development"
+[2.1.1]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.1.0...v2.1.1 "v2.1.1"
+[in development]: https://github.com/Geuthur/aa-memberaudit-dashboard/compare/v2.1.1...HEAD "In Development"
